@@ -1,0 +1,4 @@
+interface:
+  display_name: "Big Balls"
+  short_description: "Действуй решительно. Продавай результат честно."
+  default_prompt: "Используй $big-balls для текущей задачи. Доведи её до результата и покажи его ценность на фактах."
